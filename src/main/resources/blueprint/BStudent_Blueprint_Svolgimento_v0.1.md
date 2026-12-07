@@ -158,6 +158,8 @@ esterno. Vanno indicati nell'informativa e serve il consenso previsto (Piano MVP
 
 ## 9. Una missione in corso per materia (deciso il 17/11/2026)
 
+> **Aggiornato il 3/12/2026:** più missioni in pausa per materia, con un solo esercizio aperto alla volta; aprirne un'altra mette in pausa la precedente senza perdere vite. Vedi `BStudent_Blueprint_Percorsi_Impegni_v0.1.md` §3.7.
+
 9.1. Lo studente può avere **una missione in corso per ogni materia**: per esempio una di Latino e una di
 Greco aperte insieme. Sostituisce "una sola missione in corso per studente" del blueprint principale §9.1.
 
@@ -173,6 +175,8 @@ all'inizio e alla fine, **spazi doppi**. Tutto il resto deve essere preciso: pun
 gli spazi tra le parole. Esempio: "rosam  et" vale come "rosam et"; "ros am" no.
 
 ## 11. Rappresentazione SQL
+
+> **Aggiornato il 3/12/2026:** «dove si trova lo studente» non è più il primo passo non fatto: sono le tappe fatte più la tappa consigliata (calcolo in `MissionPath`). Vedi `BStudent_Blueprint_Percorsi_Impegni_v0.1.md` §3.6.
 
 Tentativi, giudizi, checkpoint, record e accrediti hanno già le loro tabelle. Serve una sola migrazione
 (v0.11) per la missione in corso per materia (§9): `mission_runs` riceve la materia e l'indice "una missione

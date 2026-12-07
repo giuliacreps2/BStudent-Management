@@ -171,6 +171,8 @@ Decisioni prese confrontando il mockup del frontend (`types/myCourses.ts`, `type
 
 ### 5.9 Missioni viste dallo studente (decisioni del 14/11/2026, schema v0.9)
 
+> **Aggiornato il 3/12/2026:** gli stati sulla mappa diventano superata, consigliata, da fare; allo studente si mostra «Percorso» invece di «Corso». Vedi `BStudent_Blueprint_Percorsi_Impegni_v0.1.md` §2.3 e §2.6.
+
 Decisioni prese confrontando il mockup (`types/missions.ts`: mappa del corso e pagina della missione) con lo schema.
 
 - **Campi nuovi della missione:** slug unico nel corso (indirizzo della pagina: l’ordine non va bene perché cambia con il riordino), tagline facoltativa, "Cosa imparerai" facoltativo (**Proposta:** massimo 5 frasi brevi), copertina facoltativa.
@@ -355,6 +357,8 @@ L’autrice non prepara le combinazioni di risposte: assegna un segnale a ogni o
 ## 9. Missioni: tentativi, timer e checkpoint
 
 ### 9.1 Accesso e sequenza
+
+> **Aggiornato il 3/12/2026:** le tappe della missione si fanno in qualsiasi ordine e l'esercizio della docente si apre per ultimo; non vale più «si procede solo se superato». Vedi `BStudent_Blueprint_Percorsi_Impegni_v0.1.md` §3.
 
 - Almeno **una vita** per avviare, ritentare o riprendere una missione.
 - L’ingresso non consuma la vita: si perde solo al fallimento.

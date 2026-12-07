@@ -145,6 +145,8 @@ sue voci compaiono in "Più avanti nel programma" con l'avviso, anche se la diff
 
 ## 4. Evoluzioni del personaggio (deciso il 16/11/2026)
 
+> **Aggiornato il 3/12/2026:** §4.1 cambia: l'Evoluzione I arriva con 4 argomenti superati, in qualsiasi ordine, non con il primo corso completato. Livello del giocatore e cristallo sono fuori dall'MVP. Vedi `BStudent_Blueprint_Percorsi_Impegni_v0.1.md` §4.
+
 4.1. Nella beta gli stadi sono **3**. La struttura permette di aggiungerne altri.
 
 | Stadio | Condizione | Effetto |
@@ -261,6 +263,8 @@ fuori da questo branch.
 
 ## 7. Sfida giornaliera e Serie (deciso il 16/11/2026)
 
+> **Aggiornato il 3/12/2026:** §7.2 cambia: la Serie giornaliera è sostituita dal Ritmo settimanale scelto dallo studente (2, 3 o 4 giorni). Vedi `BStudent_Blueprint_Percorsi_Impegni_v0.1.md` §11.
+
 7.1. **Premio della sfida giornaliera:** **1 vita extra**, una volta al giorno, quando lo studente completa
 la sfida "supera 3 oggi" (regole della sfida: blueprint principale §7.3). La vita può superare la base, come
 quelle dell'attività dedicata (blueprint principale §12.2), e non riavvia la ricarica. Un doppio invio non
@@ -333,6 +337,8 @@ Chiude il punto aperto del blueprint principale §5.6 (completamento del corso e
 missioni premium).
 
 ### 8b.1 Il corso d'ingresso
+
+> **Aggiornato il 3/12/2026:** gratuiti il percorso d'ingresso e il primo impegno con il suo piano completo; dal secondo impegno serve l'abbonamento. Vedi `BStudent_Blueprint_Percorsi_Impegni_v0.1.md` §5.8, §14 e §15.8.
 
 - Ogni materia ha un **corso d'ingresso**: è gratuito dall'inizio alla fine, senza missioni premium. L'Admin
   non permette di mettere una missione premium in un corso d'ingresso, né di rendere premium il corso.
