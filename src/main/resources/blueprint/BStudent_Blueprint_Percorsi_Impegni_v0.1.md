@@ -420,8 +420,8 @@ stato), `version_attempts` e `version_attempt_lines` (testo dello studente, temp
 ## 16. Sfondo scelto dallo studente (deciso il 7/12/2026)
 
 16.1. L'app dello studente ha più sfondi scuri, ognuno con le sue card (design system «BStudent Notte»): **Notte** (default),
-**Cielo sul mare** e **Notte sulla scogliera**. Il foglio di traduzione resta chiaro su ogni sfondo. Le lezioni video
-usano uno sfondo a parte, il Crepuscolo, che lo studente non sceglie.
+**Cielo sul mare** e **Notte sulla scogliera**. Il foglio di traduzione resta chiaro su ogni sfondo. Lo sfondo scelto
+vale in tutta l'app dello studente, lezioni video comprese: non ci sono sfondi a parte.
 
 16.2. Lo studente sceglie lo sfondo dalla pagina «Io». La scelta vale su tutti i suoi dispositivi, quindi si salva nel
 backend: campo `background_theme` su `students`, con valori `notte`, `mare`, `scogliera` e default `notte`; si legge e si
@@ -431,3 +431,23 @@ cambia sotto `/me`.
 beta si tengono gli sfondi più usati; uno sfondo tolto riporta i suoi studenti al default.
 
 16.4. Landing e area genitore non usano questi sfondi: possono restare chiare.
+
+## 17. Calendario e sincronizzazione (deciso l'8/12/2026)
+
+17.1. Il Calendario diventa una sezione dell'app dello studente (barra a sinistra su tablet e desktop, barra in basso sul
+telefono): qui si aggiungono e si cambiano gli impegni. Supera il §5.1 («non un calendario completo»); i contenuti della
+pagina sono da definire. In Home la fila dei giorni («La tua settimana» sul telefono, «La tua organizzazione» su tablet e
+desktop) apre il Calendario sul giorno toccato.
+
+17.2. **TODO dopo la beta: sincronizzazione con Google Calendar, nel backend.** Il frontend mostra solo «Collega Google
+Calendar» e lo stato del collegamento; tutto il resto sta nel backend, perché:
+- i token di Google (refresh token) sono segreti e vanno conservati cifrati sul server, mai nel browser;
+- la sincronizzazione deve funzionare anche ad app chiusa (impegno aggiunto da un altro dispositivo, promemoria);
+- il consenso al collegamento va registrato (chi, quando, cosa) ed è revocabile.
+
+Ordine proposto: prima l'**esportazione** dei nostri impegni verso il calendario dello studente (feed iCal personale,
+in sola lettura, senza OAuth), poi l'eventuale collegamento con OAuth in scrittura. La lettura del calendario Google dello
+studente richiede la verifica dell'app da parte di Google: si valuta solo se serve davvero.
+
+17.3. **TODO legale:** impegni e collegamento a un account Google sono dati di minorenni, da indicare nell'informativa
+insieme a quelli del §6.6.
